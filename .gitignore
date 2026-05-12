@@ -1,0 +1,23 @@
+# Python
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+backend/.env
+
+# Frontend
+frontend/node_modules/
+
+# RAG generated files
+backend/uploads/
+backend/vectorstore/
+
+# OS
+.DS_Store
+desktop.ini
+
+# VSCode
+.vscode/

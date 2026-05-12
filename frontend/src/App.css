@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b1020;
+  color: white;
+}
+
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 300px;
+  background: #14192d;
+  padding: 20px;
+  border-right: 1px solid #2d3557;
+}
+
+.upload-box {
+  border: 2px dashed #444;
+  padding: 30px 20px;
+  text-align: center;
+  margin: 20px 0;
+  border-radius: 10px;
+}
+
+.upload-box button,
+.process-btn,
+.input-row button {
+  margin-top: 10px;
+  background: #4f46e5;
+  border: none;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.file-item {
+  background: #1d243d;
+  padding: 12px;
+  border-radius: 8px;
+  margin: 10px 0;
+}
+
+.chat-container {
+  flex: 1;
+  padding: 40px;
+}
+
+.input-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.input-row input {
+  flex: 1;
+  padding: 15px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+}
+
+.messages {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.message {
+  padding: 18px;
+  border-radius: 12px;
+  max-width: 70%;
+}
+
+.message.bot {
+  background: #202844;
+}
+
+.message.user {
+  background: #4f46e5;
+  align-self: flex-end;
+}
